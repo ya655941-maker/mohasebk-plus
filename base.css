@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+
+:root {
+  /* Overlay layers */
+  --z-overlay: 400;
+  --z-spotlight: 1000; /* Tutorial spotlights/guided help */
+  /* System layers */
+  --z-critical: 2000; /* Critical system notifications */
+  /* spacing */
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-6: 1.5rem;
+  --spacing-8: 2rem;
+  --spacing-12: 3rem;
+  --spacing-16: 4rem;
+  --spacing-20: 5rem;
+}
+
+:root {
+  color-scheme: light;
+  --background: #f5f3fb; --foreground: #211b35;
+  --surface: #eeebf8; --surface-foreground: #211b35;
+  --sidebar: #211a3b; --sidebar-foreground: #f8f5ff;
+  --card: #ffffff; --card-foreground: #211b35;
+  --popup: #ffffff; --popup-foreground: #211b35;
+  --primary: #33256b; --primary-foreground: #ffffff;
+  --secondary: #e9e3fa; --secondary-foreground: #392b72;
+  --accent: #6950bd; --accent-foreground: #ffffff;
+  --muted: #ece9f3; --muted-foreground: #746d84;
+  --success: #16845d; --success-foreground: #ffffff;
+  --error: #c33d56; --error-foreground: #ffffff;
+  --warning: #d69a25; --warning-foreground: #241b08;
+  --info: #2765b5; --info-foreground: #ffffff; --info-hover: #1e559c; --info-active: #19477f;
+  --border: #e2deed;
+  --font-family-base: 'IBM Plex Sans Arabic', sans-serif; --font-family-display: 'Manrope', sans-serif; --font-family-monospace: ui-monospace, monospace; --font-family-cursive: cursive;
+  --shadow: 0 2px 8px rgba(37, 24, 75, .05); --shadow-md: 0 8px 24px rgba(37, 24, 75, .09); --shadow-lg: 0 18px 48px rgba(37, 24, 75, .14); --shadow-focus: 0 0 0 3px rgba(105, 80, 189, .2);
+  --radius-sm: 8px; --radius: 12px; --radius-md: 16px; --radius-lg: 22px; --radius-full: 999px;
+  --animation-duration-fast: 120ms; --animation-duration-normal: 200ms; --animation-duration-slow: 320ms;
+  --chart-color-1: #6950bd; --chart-color-2: #2d69b2; --chart-color-3: #d3a13d; --chart-color-4: #27916b; --chart-color-5: #d56d86;
+}
+.dark {
+  color-scheme: dark;
+  --background: #151222; --foreground: #f1edf9;
+  --surface: #211c32; --surface-foreground: #f1edf9;
+  --sidebar: #100d1c; --sidebar-foreground: #f8f5ff;
+  --card: #211c32; --card-foreground: #f1edf9;
+  --popup: #29223c; --popup-foreground: #f1edf9;
+  --primary: #b5a3f0; --primary-foreground: #1a1430;
+  --secondary: #332b4b; --secondary-foreground: #e3dafa;
+  --accent: #9b82e7; --accent-foreground: #171126;
+  --muted: #302a40; --muted-foreground: #b0a8c2;
+  --success: #35ad80; --success-foreground: #071d14;
+  --error: #e46b80; --error-foreground: #260910;
+  --warning: #e4b653; --warning-foreground: #241b08;
+  --info: #6da4eb; --info-foreground: #101c2d; --info-hover: #83b4f2; --info-active: #4f8bd8;
+  --border: #3b334e;
+  --shadow: 0 2px 8px rgba(0,0,0,.16); --shadow-md: 0 8px 24px rgba(0,0,0,.24); --shadow-lg: 0 18px 48px rgba(0,0,0,.32); --shadow-focus: 0 0 0 3px rgba(155,130,231,.24);
+  --chart-color-1: #aa91ef; --chart-color-2: #70a7eb; --chart-color-3: #e4bd68; --chart-color-4: #55bc91; --chart-color-5: #e58aa0;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--background); color: var(--foreground); font-family: var(--font-family-base); }
+button, input { font: inherit; }
